@@ -1,0 +1,23 @@
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
